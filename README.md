@@ -1,4 +1,6 @@
 # SSL4EO-S12
+[![Papers with Code: SOTA on EuroSAT Multispectral 13-band (80/20 Seed 42)](https://paperswithcode.co/api/v1/papers/2211.07044/leaderboard-badge.svg?eval=17094&live=1)](https://paperswithcode.co/api/v1/papers/2211.07044/leaderboard-badge-link?eval=17094)
+
 The [SSL4EO-S12 dataset](https://arxiv.org/abs/2211.07044) is a large-scale multimodal multitemporal dataset for unsupervised/self-supervised pre-training in Earth observation. The dataset consists of unlabeled patch triplets (Sentinel-1 dual-pol SAR, Sentinel-2 top-of-atmosphere multispectral, Sentinel-2 surface reflectance multispectral) from 251079 locations across the globe, each patch covering 2640mx2640m and including four seasonal time stamps.
 
 ![ssl4eo-s12](assets/hello.png)
